@@ -67,6 +67,6 @@ O objetivo é separar clientes com **padrões de renda anual** e **nível de gas
 ## 📈 Resultado
 Visualização dos **clusters** gerados pelo K‑Means:
 
-![Clusters de Clientes](images/cluster_plot.png)
+![Clusters de Clientes](cluster_plot.png)
 
 ---
